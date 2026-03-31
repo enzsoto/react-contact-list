@@ -1,16 +1,16 @@
-import rigoImageUrl from "../assets/img/rigo-baby.jpg";
-import useGlobalReducer from "../hooks/useGlobalReducer.jsx";
+import { Container } from "../components/Container.jsx";
+import { HorinzontalCard } from "../components/HorizontalCard.jsx";
 
 export const Home = () => {
 
-  const {store, dispatch} =useGlobalReducer()
-
-	return (
-		<div className="text-center mt-5">
-			<h1>Hello Rigo!!</h1>
-			<p>
-				<img src={rigoImageUrl} />
-			</p>
-		</div>
-	);
-}; 
+  return (
+    <Container>
+      <div className="row">
+        <div className="col-12">
+          <h3 className="w-100 p-3 text-center">Contacts</h3>
+        </div>
+      </div>
+      <HorinzontalCard/>
+    </Container>
+  );
+};
